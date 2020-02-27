@@ -1,5 +1,5 @@
 An API schema in Burrito follows the following general form:
-```json
+```
 {
   "name": "ProjectName",
   "root": "https://root.url/",
