@@ -7,4 +7,4 @@ There are several console arguments that can be passed to Burrito to change how 
 | CompileMode | `c` or `dll` | `-c` or `-dll` | This will cause burrito to only generate a `.dll` file, and no project code. | IncludeDebugInformation | `debug` | `-debug` | Includes `.pdb` and `.xml` information **when generating in compile mode**. |
 | IgnoreNamingConventions | `nnc` | `-nnc` | Stops burrito from automatically upper-casing the first letter of properties in classes, to follow the C# naming format. |
 | GenerateAsyncAndSync | `aas` | `-aas` | Will cause all async methods to have their synchronous counterparts generated directly underneath in all APIs. |
-| GenerateNuspec | `nuspec` | `-nuspec` | Generates a nuget specification |
+| GenerateNuspec | `nuspec` | `-nuspec` | Generates a nuget specification file (`.nuspec`) along with the project for packing the wrapper into a NuGet package. |
