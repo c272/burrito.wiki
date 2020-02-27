@@ -53,7 +53,7 @@ You can include extra information that was not explained above in your routes. B
 | ------------- | ------------- | ------------- | ------------- |
 | `method`  | string | "GetExample" | Defines the name of the **synchronous** API method when generated in Burrito. Asynchronous methods use this name, with "Async" appended. |
 | `type`  | HTTP method type (as string) | "GET" or "POST" | Defines the type of HTTP method this API route uses. (**required**) |
-| `data` | object | { "name": "X" } | Defines example data to send when using a `POST` method type. (**required when using POST**) |
+| `data` | object | `{ "name": "X" }` | Defines example data to send when using a `POST` method type. (**required when using POST**) |
 | `route` | string | "/spells" | Defines the relative route that this API calls (**required**). |
 | `validroute` | string | "/spells/acid-arrow" | Defines a valid route to call when templates are used in the route. (**required with route variables**) |
 | `returns` | string | "Spell" | Defines the name of the type derived from the returned data. (**required**) |
