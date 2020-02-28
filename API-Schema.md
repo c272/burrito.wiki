@@ -1,4 +1,4 @@
-An API schema in Burrito follows the following general form:
+An API schema follows the following general form:
 ```
 {
   "name": "ProjectName",
